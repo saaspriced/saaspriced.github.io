@@ -402,3 +402,8 @@ tr.highlight td, tr.highlight th { background: var(--highlight); font-weight: 65
   a { color: #000; }
   article { max-width: none; }
 }
+
+/* Article figures (charts) */
+article figure { margin: 1.6em 0; }
+article figure img { max-width: 100%; height: auto; display: block; border: 1px solid var(--border, #e5e7eb); border-radius: 8px; }
+article figcaption { font-size: 0.9em; opacity: 0.75; margin-top: 0.5em; }
