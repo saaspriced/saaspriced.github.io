@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zapier vs Make vs n8n: Tasks, Credits and Executions, Priced Honestly — SaaSPriced</title>
+<meta name="description" content="Zapier charges per task ($19.99/mo for 750), Make per credit ($9/mo for 10,000), n8n per execution (€20/mo cloud or free self-hosted). Same workflow, three bills — plus Make's polling trap. Checked November 2026.">
+<link rel="stylesheet" href="../style.css">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d130f" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a6b3c'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3E$%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="../index.html" translate="no">SaaS<span>Priced</span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="../index.html" aria-current="page">Comparisons</a>
+      <a href="../about.html">About</a>
+      <a href="../disclosure.html">Disclosure</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+<article>
+  <h1 class="article-title">Zapier vs Make vs n8n: Tasks, Credits and Executions, Priced Honestly</h1>
+  <p class="meta">Last updated: <time datetime="2026-11-20">November 20, 2026</time> · Prices checked against official vendor pricing pages, October–November 2026</p>
+
+  <div class="disclosure">
+    <strong>Disclosure:</strong> This article contains affiliate links. If you sign up through them, we may earn a commission at no extra cost to you. It never affects our verdicts — see our <a href="../disclosure.html">full disclosure</a>.
+  </div>
+
+  <p class="lede">Automation tools all sell "a monthly allowance of work," but each counts the work differently — Zapier per task, Make per credit, n8n per execution — so the headline prices ($19.99, $9, €20) are not comparable until you run the same workflow through all three models. We did. The gap is not small: a modest five-step workflow can cost roughly ten times more on one platform than another.</p>
+
+  <div class="verdict">
+    <strong>Short version:</strong> For most small teams and solo developers, <strong>Make</strong> is the value pick — $9/mo buys 10,000 credits, more raw automation than Zapier sells for $89. <strong>Zapier</strong> is still the easiest start and has the widest app directory (9,000+ apps); pay its premium when a specific integration only exists there. <strong>n8n</strong> wins for developers who can self-host (free, unlimited) or whose workflows are long — it bills per execution, so a 20-step workflow costs the same as a 2-step one.
+  </div>
+
+  <nav class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ol>
+    <li><a href="#at-a-glance">At a glance</a></li>
+    <li><a href="#the-same-workflow-three-bills">The same workflow, three bills</a></li>
+    <li><a href="#where-the-bill-hides">Where the bill hides</a></li>
+    <li><a href="#which-one-should-you-pick">Which one should you pick?</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="at-a-glance">At a glance</h2>
+  <div class="table-scroll" tabindex="0" role="region" aria-labelledby="tbl-cap-1">
+  <table>
+    <caption class="vh" id="tbl-cap-1">At a glance — data table</caption>
+    <thead>
+    <tr><th scope="col"></th><th scope="col">Zapier</th><th scope="col">Make</th><th scope="col">n8n</th></tr>
+  </thead>
+    <tbody>
+    <tr><th scope="row">Billing unit</th><td>Task = each successful action step (trigger free)</td><td>Credit = each module run (renamed from "operations" in Jan 2026)</td><td>Execution = one full workflow run, any length</td></tr>
+    <tr><th scope="row">Free plan</th><td>100 tasks/mo, two-step Zaps only</td><td>1,000 credits/mo, 2 active scenarios</td><td>Self-hosted Community Edition: free, unlimited</td></tr>
+    <tr><th scope="row">Entry paid plan</th><td>Professional $19.99/mo (annual) — 750 tasks</td><td>Core $9/mo (annual) — 10,000 credits</td><td>Cloud Starter €20/mo — 2,500 executions</td></tr>
+    <tr><th scope="row">App directory</th><td>9,000+ apps</td><td>3,500+ apps</td><td>400+ native, plus HTTP/webhooks for anything else</td></tr>
+    <tr><th scope="row">Watch out for</th><td>Every step bills; volume gets expensive fast</td><td>Polling triggers burn credits even when idle</td><td>Self-hosting is your job: updates, security, uptime</td></tr>
+  </tbody>
+  </table>
+  </div>
+
+  <h2 id="the-same-workflow-three-bills">The same workflow, three bills</h2>
+  <p>Take a typical small-team workflow: a five-step lead router (trigger + four actions) running 2,000 times a month.</p>
+  <div class="table-scroll" tabindex="0" role="region" aria-labelledby="tbl-cap-2">
+  <table>
+    <caption class="vh" id="tbl-cap-2">The same workflow, three bills — data table</caption>
+    <thead>
+    <tr><th scope="col"></th><th scope="col">Units consumed / month</th><th scope="col">Plan needed</th><th class="num" scope="col">Monthly cost (annual billing)</th></tr>
+  </thead>
+    <tbody>
+    <tr><th scope="row">Zapier</th><td>4 tasks × 2,000 = 8,000 tasks</td><td>Professional, 10,000-task tier</td><td class="num">~$129</td></tr>
+    <tr><th scope="row">Make</th><td>~5 credits × 2,000 = 10,000 credits</td><td>Core</td><td class="num"><strong>$9</strong></td></tr>
+    <tr><th scope="row">n8n</th><td>2,000 executions</td><td>Cloud Starter — or self-hosted</td><td class="num">€20 (or ~$0 self-hosted)</td></tr>
+  </tbody>
+  </table>
+  </div>
+  <p>Even at gentle volumes the shape holds: 5,000 simple two-step automations a month cost about $9 on Make Core versus roughly $89 on Zapier's 5,000-task tier. Zapier's defense is real — setup is faster, the app directory is unmatched, and its built-in tools (filters, paths, formatter) do not consume tasks — but you are paying for convenience per unit of work, forever.</p>
+
+  <h2 id="where-the-bill-hides">Where the bill hides</h2>
+  <h3>Make's polling trap</h3>
+  <p>Since Make renamed operations to credits in January 2026, a polling trigger consumes one credit on <em>every check</em>, even when it finds nothing new. A scenario polling every minute burns about 43,200 credits a month — more than four times the entire Core allowance — before it has automated anything. Zapier, by contrast, never charges for an empty poll. On Make, set polling intervals deliberately (15 minutes is usually plenty) or use webhooks.</p>
+  <h3>Zapier's step multiplication</h3>
+  <p>Every action step in a Zap is a separate task, and paths/filters count as steps too. A "simple" 7-step Zap run 1,000 times is 7,000 tasks. Teams routinely discover this on their second invoice. Model your highest-volume Zap before choosing a tier.</p>
+  <h3>n8n's real price is your time</h3>
+  <p>Self-hosted n8n is free and unlimited, and for developers already running a VPS it is close to unbeatable. But you own updates, backups, credentials security and uptime. The €20/mo Cloud Starter (2,500 executions) is the honest comparison point if you would rather not. Note also that n8n bills in euros.</p>
+
+  <h2 id="which-one-should-you-pick">Which one should you pick?</h2>
+  <ul>
+    <li><strong>Pick Make if</strong> you want the most automation per dollar, your workflows branch or loop, and you will keep an eye on polling intervals. Best default for solo developers and small remote teams.</li>
+    <li><strong>Pick Zapier if</strong> a must-have app is only integrated there, non-technical teammates will build their own Zaps, or your volume is low enough that the per-task premium stays small.</li>
+    <li><strong>Pick n8n if</strong> you are a developer with long, complex workflows — especially AI-agent pipelines — and either self-hosting is trivial for you or per-execution cloud billing fits your shape of work.</li>
+  </ul>
+
+  <div class="cta-row">
+    <a class="cta" href="[AFFILIATE_LINK]" rel="sponsored nofollow">Try Make free</a>
+    <a class="cta secondary" href="[AFFILIATE_LINK]" rel="sponsored nofollow">Try Zapier free</a>
+  </div>
+  <p class="cta-note">Links above are affiliate links (see disclosure). Pricing confirmed on the vendors' sites as of November 2026.</p>
+
+  <div class="method-note">
+    <strong>How we checked:</strong> Zapier figures from zapier.com/pricing (Free 100 tasks; Professional from $19.99/mo annual at 750 tasks; 5,000-task tier ~$89 annual); Make figures from make.com/pricing and Make's credits help documentation (Core $9/mo annual, 10,000 credits; credits replaced operations in January 2026); n8n figures from n8n.io/pricing (Cloud Starter €20/mo, 2,500 executions). Worked examples are our arithmetic from the vendors' published billing-unit definitions, cross-checked across independent comparisons in October–November 2026.
+  </div>
+  <nav class="article-nav" aria-label="More comparisons"><a href="../index.html">&larr; All comparisons</a></nav>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+    <a href="../index.html">Comparisons</a>
+    <a href="../about.html">About</a>
+    <a href="../disclosure.html">Affiliate Disclosure</a>
+    </nav>
+    <p>© 2026 SaaSPriced. Prices change; always confirm on the vendor's site before purchasing.</p>
+  </div>
+</footer>
+</body>
+</html>
