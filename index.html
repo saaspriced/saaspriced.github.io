@@ -10,13 +10,13 @@
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d130f" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a6b3c'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="images/mascot.png">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="index.html" translate="no">SaaS<span>Priced</span></a>
+    <a class="logo" href="index.html" translate="no"><img src="images/mascot.png" alt="" width="30" height="30">SaaS<span>Priced</span></a>
     <nav class="main-nav" aria-label="Main">
       <a href="index.html" aria-current="page">Comparisons</a>
       <a href="about.html">About</a>
@@ -26,11 +26,54 @@
 </header>
 
 <main class="wrap" id="main">
-  <section class="hero">
-    <h1>SaaS pricing, checked by hand.</h1>
-    <p>SaaSPriced compares the tools developers and remote teams actually pay for — email platforms, site builders, automation, project tracking — using the vendors' own published prices, re-checked and dated on every article.</p>
-    <p>No "best tools" listicles with made-up scores. Just the numbers, the billing traps, and a clear pick for each kind of team.</p>
+  <section class="hero-board">
+    <img class="mascot" src="images/mascot.png" alt="The SaaSPriced price-tag mascot" width="128" height="128">
+    <div>
+      <h1>Your SaaS bill went up this year. We tracked where.</h1>
+      <p>SaaSPriced checks the prices of the tools developers and remote teams actually pay for — against the vendors' own pricing pages, dated, every time. No made-up scores. Just the numbers and the traps.</p>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="n">+150%</span><span class="l">worst renewal trap found (Norton 360 Deluxe)</span></div>
+        <div class="hero-stat"><span class="n">9</span><span class="l">comparisons checked, November 2026</span></div>
+        <div class="hero-stat"><span class="n">$21.67</span><span class="l">Microsoft 365 Family, per person per year</span></div>
+      </div>
+      <a class="hero-cta" href="#wire">See the latest price changes</a>
+    </div>
   </section>
+
+  <h2 class="section-title" id="wire">The price-change wire</h2>
+  <p class="snapshot-note">Recent pricing moves we verified on official vendor pages. Newest first.</p>
+  <div class="wire">
+    <a class="wire-card" href="articles/cloud-storage-pricing-per-terabyte.html">
+      <time datetime="2026-10-08">Oct 8, 2026</time>
+      <span class="badge badge-hike">CHANGED</span>
+      <span><span class="t">Microsoft 365 Family storage cut.</span> <span class="d">New sign-ups now share one 2 TB pool instead of 1 TB per person — same $129.99/yr price.</span></span>
+    </a>
+    <a class="wire-card" href="articles/cloud-storage-pricing-per-terabyte.html">
+      <time datetime="2026-09">Sep 2026</time>
+      <span class="badge badge-hike">HIKE +25%</span>
+      <span><span class="t">pCloud lifetime 2 TB: $399 → $499.</span> <span class="d">The break-even against the yearly plan is now about 5 years.</span></span>
+    </a>
+    <a class="wire-card" href="articles/cloud-storage-pricing-per-terabyte.html">
+      <time datetime="2026-07">Jul 2026</time>
+      <span class="badge badge-hike">HIKE +20%</span>
+      <span><span class="t">iCloud+ Japan price hike.</span> <span class="d">2 TB went from ¥1,500 to ¥1,800/mo in Japan. US prices unchanged.</span></span>
+    </a>
+    <a class="wire-card" href="articles/antivirus-pricing-renewal-trap.html">
+      <time datetime="2026">2026</time>
+      <span class="badge badge-hike">TRAP +150%</span>
+      <span><span class="t">Norton 360 Deluxe renewal trap.</span> <span class="d">$49.99 the first year, $124.99 at renewal. The 3-year licences skip it entirely.</span></span>
+    </a>
+    <a class="wire-card" href="articles/kit-vs-mailchimp-vs-buttondown.html">
+      <time datetime="2025">Late 2025</time>
+      <span class="badge badge-hike">HIKE +34%</span>
+      <span><span class="t">Kit raised prices 34%.</span> <span class="d">And Mailchimp cut its free plan to 250 contacts. Buttondown is still $9/mo at 1,000 subscribers.</span></span>
+    </a>
+    <a class="wire-card" href="articles/webflow-vs-framer.html">
+      <time datetime="2026-06">May–Jun 2026</time>
+      <span class="badge badge-deal">REWRITTEN</span>
+      <span><span class="t">Webflow and Framer rewrote their plans.</span> <span class="d">Webflow folded CMS into "Premium"; Framer redrew its tiers a month later. Framer Basic with CMS is $10/mo.</span></span>
+    </a>
+  </div>
 
   <section class="snapshot" aria-labelledby="snapshot-title">
     <h2 class="snapshot-title" id="snapshot-title">From the latest checks</h2>
@@ -59,13 +102,13 @@
   <h2 class="section-title">Latest comparisons</h2>
   <div class="article-list">
     <a class="article-row" href="articles/cloud-storage-pricing-per-terabyte.html">
-      <span class="category">Cloud storage</span>
+      <span class="category">Cloud storage <span class="badge badge-new">NEW</span></span>
       <h3>Cloud Storage Pricing in 2026: What a Terabyte Actually Costs</h3>
       <p>At 2 TB, Google One and pCloud tie at $50.00 per TB per year; Dropbox and iCloud+ land at $59.94. And in October 2026 Microsoft quietly cut its family plan from up to 6 TB to one shared 2 TB pool.</p>
       <p class="checked">Prices checked November 2026</p>
     </a>
     <a class="article-row" href="articles/antivirus-pricing-renewal-trap.html">
-      <span class="category">Security software</span>
+      <span class="category">Security software <span class="badge badge-hike">TRAP +150%</span></span>
       <h3>Antivirus Pricing in 2026: The Renewal Trap, Priced Per Device</h3>
       <p>Norton 360 Deluxe renews at $124.99 after a $49.99 first year. We priced Norton, Trend Micro and ESET per device per year — including the 3-year licences that skip the trap.</p>
       <p class="checked">Prices checked November 2026</p>
@@ -83,7 +126,7 @@
       <p class="checked">Prices checked November 2026</p>
     </a>
     <a class="article-row" href="articles/kit-vs-mailchimp-vs-buttondown.html">
-      <span class="category">Email &amp; newsletters</span>
+      <span class="category">Email &amp; newsletters <span class="badge badge-hike">HIKE +34%</span></span>
       <h3>Kit vs Mailchimp vs Buttondown: What a Newsletter Actually Costs in 2026</h3>
       <p>Kit raised its prices 34% in late 2025 and Mailchimp shrank its free plan again. We priced all three at 1,000, 5,000 and 10,000 subscribers.</p>
       <p class="checked">Prices checked October–November 2026</p>

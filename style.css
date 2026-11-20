@@ -407,3 +407,146 @@ tr.highlight td, tr.highlight th { background: var(--highlight); font-weight: 65
 article figure { margin: 1.6em 0; }
 article figure img { max-width: 100%; height: auto; display: block; border: 1px solid var(--border, #e5e7eb); border-radius: 8px; }
 article figcaption { font-size: 0.9em; opacity: 0.75; margin-top: 0.5em; }
+
+/* ===== 2026-11-20 revenue-first rebuild =====
+   Direction (from successful comparison media): flash lives in the
+   numbers and badges, the page itself stays calm. One bold element:
+   the dark "price wire" hero board. Gold = deal, red = price hike. */
+
+:root {
+  --navy: #101c3a;
+  --navy-ink: #f2f5ff;
+  --gold: #f5b921;
+  --gold-ink: #241a00;
+  --hike: #d92c1f;
+  --hike-ink: #ffffff;
+}
+
+/* Logo with mascot */
+.logo { display: inline-flex; align-items: center; gap: 9px; }
+.logo img { width: 30px; height: 30px; border-radius: 7px; display: block; }
+
+/* Hero: the price-wire board */
+.hero-board {
+  background: var(--navy);
+  color: var(--navy-ink);
+  border-radius: 14px;
+  padding: 30px 28px 26px;
+  margin: 6px 0 30px;
+  display: grid;
+  grid-template-columns: 128px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.hero-board .mascot { width: 128px; height: 128px; border-radius: 18px; display: block; }
+.hero-board h1 {
+  color: #fff;
+  font-size: clamp(1.65rem, 4.6vw, 2.3rem);
+  line-height: 1.25;
+  margin: 0 0 10px;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.hero-board p { color: #c4cfef; margin: 0 0 16px; max-width: 34rem; font-size: 1.02rem; }
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px 34px; margin: 0 0 20px; }
+.hero-stat .n {
+  display: block;
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+.hero-stat .l { font-size: 0.85rem; color: #c4cfef; }
+.hero-cta {
+  display: inline-flex; align-items: center; min-height: 48px;
+  background: var(--gold); color: var(--gold-ink);
+  font-weight: 800; padding: 11px 24px; border-radius: var(--radius);
+  text-decoration: none; font-size: 1.02rem;
+}
+.hero-cta:hover { background: #ffc93d; text-decoration: none; }
+@media (max-width: 640px) {
+  .hero-board { grid-template-columns: 84px 1fr; padding: 22px 18px 20px; gap: 16px; }
+  .hero-board .mascot { width: 84px; height: 84px; border-radius: 12px; }
+  .hero-stat .n { font-size: 1.45rem; }
+}
+
+/* Price-change wire: dated alert cards */
+.wire { display: grid; gap: 10px; margin: 12px 0 6px; }
+.wire-card {
+  display: flex; gap: 14px; align-items: baseline;
+  padding: 13px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink); text-decoration: none;
+  background: var(--bg);
+}
+.wire-card:hover { background: var(--bg-soft); text-decoration: none; }
+.wire-card time { color: var(--muted); font-size: 0.85rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.wire-card .t { font-weight: 650; }
+.wire-card .d { color: var(--muted); font-size: 0.92rem; }
+
+/* Badges: the only loud elements on the page */
+.badge {
+  display: inline-block; flex: none;
+  font-size: 0.74rem; font-weight: 800; letter-spacing: 0.04em;
+  padding: 2.5px 8px; border-radius: 999px; vertical-align: 0.12em;
+}
+.badge-hike { background: var(--hike); color: var(--hike-ink); }
+.badge-deal { background: var(--gold); color: var(--gold-ink); }
+.badge-new { background: var(--accent); color: #fff; }
+
+/* Article verdict card: the answer + the revenue route, above the fold */
+.pick-card {
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  padding: 18px 20px 14px;
+  margin: 0 0 26px;
+  background: var(--bg);
+}
+.pick-card .pick-label { font-size: 0.82rem; font-weight: 800; letter-spacing: 0.05em; color: var(--accent-strong); margin: 0 0 4px; }
+.pick-card .pick-name { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 2px; }
+.pick-card .pick-price { font-size: 1.06rem; margin: 0 0 4px; font-variant-numeric: tabular-nums; }
+.pick-card .pick-why { color: var(--muted); font-size: 0.95rem; margin: 0 0 14px; }
+.pick-card .cta-row { margin: 0 0 8px; }
+.pick-card .pick-meta { font-size: 0.82rem; color: var(--muted); margin: 6px 0 2px; }
+
+/* Sticky bottom bar (articles, phones only) */
+.sticky-bar { display: none; }
+@media (max-width: 640px) {
+  .sticky-bar {
+    display: flex; align-items: center; gap: 10px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    background: var(--navy); color: var(--navy-ink);
+    padding: 9px 12px calc(9px + env(safe-area-inset-bottom));
+    box-shadow: 0 -4px 18px rgb(0 0 0 / 0.3);
+  }
+  .sticky-bar .sb-text { font-size: 0.83rem; line-height: 1.35; min-width: 0; }
+  .sticky-bar .sb-text strong { color: #fff; display: block; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sticky-bar .sb-btn {
+    flex: none; background: var(--gold); color: var(--gold-ink);
+    font-weight: 800; font-size: 0.92rem; text-decoration: none;
+    padding: 10px 16px; border-radius: 8px;
+  }
+  body:has(.sticky-bar) { padding-bottom: 74px; }
+  .site-footer { margin-bottom: 0; }
+}
+
+/* Phones: comparison tables become stacked cards (row header = card title) */
+@media (max-width: 640px) {
+  .table-scroll { overflow-x: visible; }
+  .table-scroll table { min-width: 0; border: 0; }
+  .table-scroll thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table-scroll tbody tr {
+    display: block; border: 1px solid var(--line); border-radius: var(--radius);
+    margin: 0 0 10px; padding: 6px 0; background: var(--bg);
+  }
+  .table-scroll tbody th[scope="row"], .table-scroll tbody td {
+    display: block; position: static; border: 0; box-shadow: none; padding: 5px 13px;
+  }
+  .table-scroll tbody th[scope="row"] { font-size: 1.02rem; padding-top: 8px; }
+  .table-scroll td.num, .table-scroll th.num { text-align: left; }
+}
+
+@media print { .sticky-bar, .hero-board { display: none; } }
